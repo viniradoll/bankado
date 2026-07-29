@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@mantine/charts": "^9.5.0",
+    "@mantine/core": "^9.5.0",
+    "@mantine/dates": "^9.5.0",
+    "@mantine/form": "^9.5.0",
+    "@mantine/hooks": "^9.5.0",
+    "dayjs": "^1.11.21",
+    "recharts": "^3.10.1"
+  }
+}
